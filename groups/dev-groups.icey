@@ -1,0 +1,23 @@
+[packages]: {
+    system.packages = [
+        "gcc"
+        "make"
+        "binutils"
+        "m4"
+        "autoconf"
+        "automake"
+        "libtool"
+        "pkgconf"
+        "bison"
+        "flex"
+        "texinfo"
+        "patch"
+        "file"
+        "gawk"
+        "sed"
+        "grep"
+        "gzip"
+        "tar"
+        "diffutils"
+    ]
+}
