@@ -1,0 +1,17 @@
+[packages]: {
+    system.packages = [
+        "bash"
+        "coreutils"
+        "util-linux"
+        "findutils"
+        "grep"
+        "sed"
+        "gawk"
+        "procps-ng"
+        "iproute2"
+        "iputils"
+        "which"
+        "less"
+        "man-db"
+    ]
+}
